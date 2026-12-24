@@ -1,0 +1,33 @@
+# Secrets and credentials (NEVER commit these)
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*kubeconfig*
+kubeconfig
+config.yaml
+secrets/
+credentials/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor and temporary files
+*.swp
+*.swo
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# Python virtual environments & Terraform state (future labs)
+venv/
+.venv/
+__pycache__/
+*.tfstate
+*.tfstate.*
